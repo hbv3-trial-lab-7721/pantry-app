@@ -1,15 +1,1 @@
-# owners
-/.github/ @alonesusvictim
-/p1 @alonesusvictim
-p2/ @alonesusvictim
-/p3/** @alonesusvictim
-*.sql @alonesusvictim
-/my\ dir/ @alonesusvictim
-/p4/	@alonesusvictim
-/p5/ @alonesusvictim # billing team
-**/p6 @alonesusvictim
-/p7/*.txt @alonesusvictim
-/p8/ @AlonesusVictim
-/p9/ @alonesusvictim @no-such-user-xyz-771
-/p10/?.txt @alonesusvictim
-/p11/ @alonesusvictim
+/free/ @alonesusvictim
